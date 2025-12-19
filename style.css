@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+textarea{
+    display: flex;
+    width: 80%;
+    
+    padding: 60px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.submit{
+    margin-top: 20px;
+    width: 20%;
+    padding: 20px;
+    margin-left: 79%;
+    background-color: rgb(14, 165, 14);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.input-new{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+.input-new input{
+    padding: 30px;
+    width: 80%;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.input-new label{
+    margin-left: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+@media  (max-width:500px) {
+    .input-new{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+    .input-new input{
+        width: 90%;
+    }
+    textarea{
+        width: 90%;
+        
+    }
+    .submit{
+        width: 85%;
+        margin-left: 12px;
+    }
+
+}
